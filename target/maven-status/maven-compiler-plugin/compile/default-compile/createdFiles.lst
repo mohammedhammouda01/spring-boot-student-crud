@@ -1,0 +1,5 @@
+com/iugaza/studentapp/repository/StudentRepository.class
+com/iugaza/studentapp/StudentappApplication.class
+com/iugaza/studentapp/controller/StudentController.class
+com/iugaza/studentapp/model/Student.class
+com/iugaza/studentapp/service/StudentService.class
